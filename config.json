@@ -1,0 +1,4 @@
+{
+  "disk_warning_percent": 80,
+  "audit_log": "logs/toolkit.log"
+}
